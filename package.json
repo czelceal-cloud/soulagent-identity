@@ -1,0 +1,20 @@
+{
+  "name": "@soulagent/identity",
+  "version": "0.1.0",
+  "description": "Lightweight identity verification SDK for JavaScript/TypeScript applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": ["identity", "verification", "auth", "sdk"],
+  "author": "SoulAgent Team",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
